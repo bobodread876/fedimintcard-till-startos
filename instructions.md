@@ -2,15 +2,19 @@
 
 This till requires a Card 4.0 registry. It accepts Card 4.0 and compatible later 4.x cards only. Keep a 3.0 till for 3.0 cards or a 3.0 registry. The till supports Bitcoin mint v1 and mint v2. Card operations require a registry that supports the federation’s mint.
 
-Phones running the Fedimint Card POS app connect to this till to charge cards. The till needs a
+Flash POS and Fedimint Card POS connect to this till to charge cards. The till needs a
 wallet in your federation, and it needs to be connected to the fedimintcard registry, which you
 approve from the provisioner app you already use.
 
 ## Download and install
 
-The [Card 4.0 release](https://github.com/fedimintcard/fedimintcard/releases/tag/till-v0.1.0) includes StartOS package `0.1.0:12` for [Intel or AMD (x86_64)](https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/fedimintcard-till-0.1.0-12-x86_64.s9pk) and [ARM64 (aarch64)](https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/fedimintcard-till-0.1.0-12-aarch64.s9pk). Choose the package for your server and check the download against [SHA256SUMS](https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/SHA256SUMS) before sideloading it in StartOS.
+The [Card 4.0 release](https://github.com/bobodread876/fedimintcard-till-startos/releases/tag/startos-0.1.1-0) includes StartOS package `0.1.1:0` for [Intel or AMD (x86_64)](https://github.com/bobodread876/fedimintcard-till-startos/releases/download/startos-0.1.1-0/fedimintcard-till-0.1.1-0-x86_64.s9pk) and [ARM64 (aarch64)](https://github.com/bobodread876/fedimintcard-till-startos/releases/download/startos-0.1.1-0/fedimintcard-till-0.1.1-0-aarch64.s9pk). Choose the package for your server and check the download against [SHA256SUMS](https://github.com/bobodread876/fedimintcard-till-startos/releases/download/startos-0.1.1-0/SHA256SUMS) before sideloading it in StartOS.
 
-For an Android POS phone, the release includes the [signed POS 1.1.0 build 8 APK](https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/FedimintCard-POS-1.1.0-8.apk) and its [SHA-256 checksum](https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/FedimintCard-POS-1.1.0-8.apk.sha256). Keep using the same install channel for future updates. Before changing channels or reinstalling the app, connect the phone to the till and confirm **0 waiting to sync** in POS Settings.
+For an Android POS phone, use the previous mobile release’s [signed POS 1.1.0 build 8 APK](https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/FedimintCard-POS-1.1.0-8.apk) and its [SHA-256 checksum](https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/FedimintCard-POS-1.1.0-8.apk.sha256). Keep using the same install channel for future updates. Before changing channels or reinstalling the app, connect the phone to the till and confirm **0 waiting to sync** in POS Settings.
+
+## Pair a register for automatic sweeps
+
+In the till’s owner dashboard, confirm the payout address and limits. Create a Flash POS sweep pairing for the merchant’s Flash wallet, or choose the register sweep code for Fedimint Card POS. Scan that code in the corresponding app. The register can switch automatic sweeps on or off. Changing the destination or limits requires the owner dashboard.
 
 ## Documentation
 
