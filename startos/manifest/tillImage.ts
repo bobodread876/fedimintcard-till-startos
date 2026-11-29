@@ -1,1 +1,1 @@
-export const tillImage = { dockerTag: 'ghcr.io/fedimintcard/till:0.1.0@sha256:6b6af105a2b3822a082c1d92ddc41c3d450b91543fc3b365d6ddbc2e31a519dd' } as const
+export const tillImage = { dockerTag: 'ghcr.io/fedimintcard/till:sha-339803ec4ed9ad74256c2a0fe0b1406d4bc0d060@sha256:03cbf4bf01e8199a0a40774bbcb6edb812555365237f66b0a84bb67960dcca5c' } as const
