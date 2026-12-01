@@ -55,14 +55,15 @@ export const main = sdk.setupMain(async ({ effects }) => {
 
   const posOrigin = await preferredPosOrigin(effects)
 
+  const tillContainer = sdk.SubContainer.of(
+    effects,
+    { imageId: 'till' },
+    dataMount(),
+    'till',
+  )
   const daemons = sdk.Daemons.of(effects)
     .addDaemon('till', {
-      subcontainer: sdk.SubContainer.of(
-        effects,
-        { imageId: 'till' },
-        dataMount(),
-        'till',
-      ),
+      subcontainer: tillContainer,
       exec: {
         // Flags, not env: they show in the process list and the till's startup line, and clap
         // reads them the same on every runtime.
@@ -168,6 +169,12 @@ export const main = sdk.setupMain(async ({ effects }) => {
           }
         },
       },
+      requires: [],
+    })
+    .addDaemon('fedi-companions', {
+      subcontainer: tillContainer,
+      exec: { command: ['/usr/local/bin/card-fedi-companions'] },
+      ready: { display: null, fn: () => ({ result: 'success' }) },
       requires: [],
     })
     .addHealthCheck('registry', {

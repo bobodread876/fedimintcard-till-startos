@@ -4,7 +4,7 @@ import { long, short } from './i18n'
 
 export const manifest = setupManifest({
   id: 'fedimintcard-till',
-  title: 'Fedimint Card 4.0 Till',
+  title: 'Fedimint Card 4.1 Till',
   license: 'MIT',
   packageRepo: 'https://github.com/bobodread876/fedimintcard-till-startos',
   upstreamRepo: 'https://github.com/fedimintcard/fedimintcard',
