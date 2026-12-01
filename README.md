@@ -2,11 +2,11 @@
   <img src="icon.svg" alt="Fedimint Card Till Logo" width="21%">
 </p>
 
-# Fedimint Card 4.0 Till on StartOS
+# Fedimint Card 4.1 Till on StartOS
 
-This till requires a Card 4.0 registry. It accepts Card 4.0 and compatible later 4.x cards only. Keep a 3.0 till for 3.0 cards or a 3.0 registry. The till supports Bitcoin mint v1 and mint v2. Card operations require a registry that supports the federation’s mint.
+Use a Card 4.1 registry with this package. It accepts Card 4.0 and 4.1 cards. Keep a 3.0 till for 3.0 cards or a 3.0 registry. The till supports Bitcoin mint v1 and mint v2. Card operations require a registry that supports the federation’s mint.
 
-[Download the Card 4.0 StartOS packages](https://github.com/bobodread876/fedimintcard-till-startos/releases/tag/startos-0.1.1-0). The [merchant setup guide](instructions.md#getting-set-up) covers registry selection, pairing and how to confirm the phone is ready for offline sales.
+[Download the Card 4.1 StartOS packages](https://github.com/bobodread876/fedimintcard-till-startos/releases/tag/startos-0.2.0-2). The [merchant setup guide](instructions.md#getting-set-up) covers registry selection, pairing and how to confirm the phone is ready for offline sales.
 
 > Everything not listed in this document should behave the same as upstream
 > Fedimint Card Till. If a feature, setting, or behavior is not mentioned here,
@@ -126,7 +126,7 @@ only the interface's public https domains: the Forge app refuses plain http to a
 
 ## Installation and First-Run Flow
 
-Choose the signed `.s9pk` for the server’s processor from the [Card 4.0 release](https://github.com/bobodread876/fedimintcard-till-startos/releases/tag/startos-0.1.1-0). For an upgrade, back up the existing service and sideload the package over it. Start the service and copy its generated password using **Show admin password**. Open the **Till admin** interface and complete setup in the browser. The original actions also remain available. An operator who uses **Join federation** as an action must stop the service first. The browser joins an unconfigured till while the process is running.
+Choose the signed `.s9pk` for the server’s processor from the [Card 4.1 release](https://github.com/bobodread876/fedimintcard-till-startos/releases/tag/startos-0.2.0-2). For an upgrade, back up the existing service and sideload the package over it. Start the service and copy its generated password using **Show admin password**. Open the **Till admin** interface and complete setup in the browser. The original actions also remain available. An operator who uses **Join federation** as an action must stop the service first. The browser joins an unconfigured till while the process is running.
 
 ## Actions
 
